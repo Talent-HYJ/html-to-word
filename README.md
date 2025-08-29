@@ -25,13 +25,13 @@
 
 ```bash
 # 使用 npm
-npm install html-to-word
+npm install html-to-word-js
 
 # 使用 yarn
-yarn add html-to-word
+yarn add html-to-word-js
 
 # 使用 pnpm
-pnpm add html-to-word
+pnpm add html-to-word-js
 ```
 
 
@@ -47,7 +47,7 @@ pnpm add html-to-word
 
 ```typescript
 // 浏览器环境使用
-import { convertHtmlToDocxBuffer } from 'html-to-word';
+import { convertHtmlToDocxBuffer } from 'html-to-word-js';
 
 const html = `
   <h1 style="color: #2E86C1; font-size: 24pt;">文档标题</h1>
@@ -65,7 +65,7 @@ const result = await convertHtmlToDocxBuffer(html);
 <html>
 <head>
     <title>HTML to Word 示例</title>
-    <script src="https://unpkg.com/html-to-word@latest/dist/browser/index.js"></script>
+    <script src="https://unpkg.com/html-to-word-js@latest/dist/browser/index.js"></script>
 </head>
 <body>
     <button onclick="convertToWord()">转换为 Word</button>
@@ -106,7 +106,7 @@ const result = await convertHtmlToDocxBuffer(html);
 <html>
 <head>
     <title>HTML to Word 示例</title>
-    <script src="https://unpkg.com/html-to-word@latest/dist/umd/index.umd.js"></script>
+    <script src="https://unpkg.com/html-to-word-js@latest/dist/umd/index.umd.js"></script>
 </head>
 <body>
     <button onclick="convertToWord()">转换为 Word</button>
@@ -143,7 +143,7 @@ const result = await convertHtmlToDocxBuffer(html);
 ### 高级用法
 
 ```typescript
-import { convertHtmlToDocxBuffer } from 'html-to-word';
+import { convertHtmlToDocxBuffer } from 'html-to-word-js';
 
 const html = `
   <h1>我的文档</h1>
@@ -656,7 +656,7 @@ function docxToBuffer(
 <html>
 <head>
     <title>HTML to Word 快速开始</title>
-    <script src="https://unpkg.com/html-to-word@latest/dist/browser/index.js"></script>
+    <script src="https://unpkg.com/html-to-word-js@latest/dist/browser/index.js"></script>
 </head>
 <body>
     <h1>HTML to Word 转换器</h1>
@@ -706,7 +706,7 @@ function docxToBuffer(
 
 ```tsx
 import React, { useState } from 'react';
-import { convertHtmlToDocxBuffer } from 'html-to-word';
+import { convertHtmlToDocxBuffer } from 'html-to-word-js';
 
 function WordConverter() {
   const [html, setHtml] = useState('');
@@ -783,7 +783,7 @@ export default WordConverter;
 </template>
 
 <script>
-import { convertHtmlToDocxBuffer } from 'html-to-word';
+import { convertHtmlToDocxBuffer } from 'html-to-word-js';
 
 export default {
   data() {

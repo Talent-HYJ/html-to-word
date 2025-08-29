@@ -1,5 +1,5 @@
 {
-  "name": "html-to-word",
+  "name": "html-to-word-js",
   "version": "1.0.0",
   "description": "一个将HTML转换为DOCX文档的TypeScript库，支持标题、段落、文本格式化、列表等常见HTML元素",
   "main": "./dist/browser/index.js",
